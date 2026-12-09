@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "Inter";
+  src: url(/first-task-verstka/fonts/InterRegular.woff2) format(woff2);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Inter";
+  font-size: 18px;
+  font-weight: 400;
+  background-color: white;
+  line-height: 1.5;
+  color: black;
+}
+.container-card {
+  max-width: auto;
+  height: auto;
+  background-color: #1a1d22;
+  display: flex;
+  gap: 16px;
+  max-width: 390px;
+}
+.title-card {
+  font-size: 20px;
+  color: #f3f4f6;
+  margin: 0px;
+  margin-bottom: 4px;
+  margin-top: 16px;
+}
+.second-title-card {
+  color: #9ca3af;
+  margin: 0px;
+  margin-bottom: 12px;
+}
+.button-card {
+  background-color: #00447c;
+  color: #f3f4f6;
+  border-radius: 10px;
+  width: 90px;
+  height: 33px;
+  border: none;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.right-block {
+  display: flex;
+  flex-direction: column;
+}
